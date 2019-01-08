@@ -4,7 +4,7 @@
 
 #### 工具栏
 
-参数名：toolbar
+字段：toolbar
 
 类型：Array
 
@@ -22,7 +22,7 @@ toolbar: ['bold', 'h1', 'h2', 'link', 'image', 'full']
 
 ##### 本地图片上传
 
-参数名：imageUpload 服务器图片上传接口地址。
+字段：imageUpload 服务器图片上传接口地址。
 
 ###### 客户端
 
@@ -36,7 +36,7 @@ toolbar: ['bold', 'h1', 'h2', 'link', 'image', 'full']
 
 ##### 图片链接上传
 
-参数名：imageUpload 服务器图片上传接口地址。
+字段：imageLinkUpload 服务器图片上传接口地址。
 
 ###### 客户端
 
